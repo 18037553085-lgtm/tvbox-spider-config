@@ -35,16 +35,6 @@
       "changeable": 0
     },
     {
-      "key": "baidu",
-      "name": "百度资源",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0
-    },
-    {
       "key": "feifan",
       "name": "非凡资源",
       "type": 1,
