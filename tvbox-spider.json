@@ -25,8 +25,18 @@
       "changeable": 0
     },
     {
+      "key": "iqiyi",
+      "name": "爱奇艺资源(次选)",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
       "key": "liangzi",
-      "name": "量子资源(次选)",
+      "name": "量子资源",
       "type": 1,
       "api": "https://lzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
